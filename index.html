@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>VenturePilot AI — Your Business Needs a Workforce</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Display Font: BubbledotICG-FinePos -->
+  <link rel="stylesheet" href="https://db.onlinewebfonts.com/c/8cb707a9b8a73f8a7403336b861c3074?family=BubbledotICG-FinePos" />
+
+  <!-- Font Awesome 6.5.2 -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video
+    class="bg-video"
+    autoplay
+    muted
+    loop
+    playsinline
+    aria-hidden="true"
+  >
+    <source
+      src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260809_012548_ef22562c-c0ae-4816-ad9d-f8922af4e6a7.mp4"
+      type="video/mp4"
+    />
+  </video>
+
+  <!-- Cinematic Background Overlay -->
+  <div class="bg-overlay" aria-hidden="true"></div>
+
+  <!-- Single Viewport Master Layout -->
+  <div class="page" id="page-container">
+    
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header-inner">
+        <!-- Logo -->
+        <a href="#" class="logo-container" aria-label="VenturePilot AI Home">
+          <img src="assets/logo.webp" alt="VenturePilot AI Logo" class="logo-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'><circle cx=\'50\' cy=\'50\' r=\'45\' fill=\'%23000\'/><polygon points=\'35,25 75,50 35,75 45,50\' fill=\'%23fff\'/></svg>'" />
+        </a>
+
+        <!-- Desktop Navigation Pill -->
+        <nav class="nav-pill" aria-label="Primary Navigation">
+          <a href="#" class="nav-link active">
+            <span>Home</span>
+            <span class="active-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </span>
+          </a>
+          <a href="#workforce" class="nav-link"><span>Workforce</span></a>
+          <a href="#command-center" class="nav-link"><span>Command Center</span></a>
+          <a href="#how-it-works" class="nav-link"><span>How It Works</span></a>
+        </nav>
+
+        <!-- Sign In Button Pill -->
+        <a href="#login" class="signin-pill">Sign in</a>
+
+        <!-- Mobile Hamburger Button -->
+        <button class="mobile-burger" id="burger-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+          <span class="burger-bar"></span>
+          <span class="burger-bar"></span>
+          <span class="burger-bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main class="hero">
+      <div class="hero-inner">
+        
+        <!-- System Status / Trust Pill -->
+        <div class="system-status-pill" id="hero-status">
+          <div class="trust-avatar-stack" aria-hidden="true">
+            <div class="trust-avatar" title="AI CEO"><span class="trust-dot-inner"></span></div>
+            <div class="trust-avatar" title="7 Agents">AG</div>
+            <div class="trust-avatar" title="Human Governance">HU</div>
+          </div>
+          <span class="status-text">AI-OPERATED BUSINESS SYSTEM</span>
+        </div>
+
+        <!-- Hero Headline -->
+        <h1 class="hero-headline" id="hero-headline">
+          <span>Your Business</span>
+          <span>Needs A Workforce.</span>
+        </h1>
+
+        <!-- Hero Subhead -->
+        <p class="hero-subhead" id="hero-subhead">
+          Set a business objective. VenturePilot's AI CEO plans the strategy, coordinates specialized agents, executes the work, and brings consequential decisions back to you.
+        </p>
+
+        <!-- Primary & Secondary CTAs -->
+        <div class="cta-group" id="hero-cta">
+          <a href="#activate" class="cta-primary" id="cta-primary-btn">
+            <span>Activate Your AI Workforce</span>
+            <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
+          </a>
+          <a href="#how-it-works" class="cta-secondary">See How It Works</a>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- STATS FOOTER -->
+    <footer class="stats-footer">
+      <div class="stats-grid">
+        
+        <div class="stat-col" data-target="120" data-prefix="&lt;" data-suffix="ms">
+          <span class="stat-icon font-display">&lt;</span>
+          <span class="stat-value" id="stat-val-1">&lt;120ms</span>
+          <span class="stat-label">Inference Orchestration</span>
+        </div>
+
+        <div class="stat-col" data-target="99.99" data-prefix="" data-suffix="%">
+          <span class="stat-icon font-display">%</span>
+          <span class="stat-value" id="stat-val-2">99.99%</span>
+          <span class="stat-label">System Availability</span>
+        </div>
+
+        <div class="stat-col" data-target="24" data-prefix="*" data-suffix="/7">
+          <span class="stat-icon font-display">*</span>
+          <span class="stat-value" id="stat-val-3">24/7</span>
+          <span class="stat-label">Autonomous Runtime</span>
+        </div>
+
+        <div class="stat-col" data-target="7" data-prefix="#" data-suffix="">
+          <span class="stat-icon font-display">#</span>
+          <span class="stat-value" id="stat-val-4">7</span>
+          <span class="stat-label">Specialized AI Agents</span>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Mobile Overlay Navigation Menu Sheet -->
+  <div class="mobile-menu-overlay" id="mobile-overlay" aria-hidden="true">
+    <div class="mobile-menu-sheet">
+      <nav class="mobile-nav">
+        <a href="#" class="mobile-nav-link active">
+          <span>Home</span>
+          <span class="active-dots"><span></span><span></span><span></span></span>
+        </a>
+        <a href="#workforce" class="mobile-nav-link"><span>Workforce</span></a>
+        <a href="#command-center" class="mobile-nav-link"><span>Command Center</span></a>
+        <a href="#how-it-works" class="mobile-nav-link"><span>How It Works</span></a>
+        <a href="#login" class="mobile-nav-signin">Sign in</a>
+      </nav>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

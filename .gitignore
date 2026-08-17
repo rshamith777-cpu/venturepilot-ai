@@ -1,0 +1,77 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+.Env
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.*.local
+.envrc
+.direnv/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.vercel/
+.nuxt/
+*.local
+
+# Docker
+*.pid
+*.pid.lock
+
+# Coverage / test reports
+coverage/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.coverage.*
+tests/reports/
+
+# Local DB / volumes
+*.db
+*.sqlite
+*.sqlite3
+local-dev.db
+*.pg_dump
+
+# OS
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDE tooling config (keep structure, ignore node_modules)
+.kilo/node_modules/
+.kilocode/node_modules/
+
+# Evidence artifacts (generated)
+evidence/
+
+# Python test DB files
+test.db
